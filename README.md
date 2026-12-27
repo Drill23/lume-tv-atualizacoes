@@ -1,18 +1,35 @@
-# Lume TV Player
+# Lume TV Player 4.1.4
 
-**Lume TV** é um **player de vídeo pessoal (reprodutor de mídia)** multiplataforma desenvolvido pelo **Demerzel Studio**.
+[Site oficial e downloads](https://lume-tv-be0.pages.dev/#baixar) · [Como instalar](https://lume-tv-be0.pages.dev/#como-instalar) · [Histórico de versões](https://github.com/Drill23/lume-tv-atualizacoes/releases)
 
-🌐 **Site oficial e downloads:** [https://lume-tv-be0.pages.dev](https://lume-tv-be0.pages.dev)
+![Lume TV Player com o Prisma na tela da TV](https://lume-tv-be0.pages.dev/assets/n7/sala-1600.webp)
 
-## Sobre o aplicativo
+## Conheça o N7
 
-- Reprodutor cinematográfico com interface *Liquid Glass* para **Android, Android TV, Fire TV Stick, Windows (7 ao 11) e iPhone (iOS)**.
-- Pensado para você organizar e assistir aos **seus filmes preferidos, suas séries favoritas, seus animes, desenhos e suas listas M3U / EPG** em um só lugar.
-- Preferência de áudio em português do Brasil, Smart Auto-Sub, sincronia de legenda (`±0,5 s`), perfis com PIN, Modo Infantil e Player YouTube integrado.
+O **N7** prepara o vídeo enquanto você vê os detalhes. Quando uma fonte perde velocidade, outra compatível pode ajudar a carregar os próximos trechos. O resultado varia conforme o arquivo, a conexão e as fontes disponíveis.
 
-## Acesso
+Na ficha de um título, espere **Preparando…** mudar para **Assistir** ou **Continuar**. Quando você escolhe um episódio na lista, **Preparando, aguarde…** confirma o pedido. O episódio começa sozinho.
 
-Para ativar e sincronizar seus perfis e listas no player, utilize o código de ativação informado no site oficial.
+## Android, TV e iPhone
+
+| Aparelho | Arquivo oficial | Tamanho |
+| --- | --- | ---: |
+| Android, Android TV e TV Box · ARM de 32 e 64 bits | [APK Universal](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/v4.1.4/Lume-TV-4.1.4-Android.apk) | 52,8 MB |
+| Android · ARM de 64 bits | [APK ARM64](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/v4.1.4/Lume-TV-4.1.4-ARM64.apk) | 27,4 MB |
+| Fire TV Stick e aparelhos ARM de 32 bits | [APK leve](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/v4.1.4/Lume-TV-4.1.4-FireStick.apk) | 28,0 MB |
+| iPhone · iOS 18 ou posterior | [Pacote IPA](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/v4.1.4/Lume-TV-4.1.4-iPhone.ipa) | 48,2 MB |
+
+Android requer API 25 ou posterior. O IPA é para assinatura local ou importação no LiveContainer. Confira as [notas da versão](https://github.com/Drill23/lume-tv-atualizacoes/releases/tag/v4.1.4) e os [códigos SHA-256](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/v4.1.4/SHA256-4.1.4.txt).
+
+## Windows
+
+| Windows | Arquivo oficial | Tamanho |
+| --- | --- | ---: |
+| Windows 7 a 11 · 32 ou 64 bits | [Instalador](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/windows-v4.1.4/Instalar-Lume-TV-4.1.4.exe) | 148,0 MB |
+| Edição portátil · 64 bits | [ZIP x64](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/windows-v4.1.4/LumeTV-4.1.4-Win64.zip) | 99,2 MB |
+| Edição portátil · 32 bits | [ZIP x86](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/windows-v4.1.4/LumeTV-4.1.4-Win7-x86.zip) | 94,4 MB |
+
+Nas edições portáteis, extraia a pasta inteira antes de abrir o aplicativo. Os arquivos de atualização interna ficam separados do instalador. Veja as [notas do Windows](https://github.com/Drill23/lume-tv-atualizacoes/releases/tag/windows-v4.1.4) e os [códigos SHA-256](https://github.com/Drill23/lume-tv-atualizacoes/releases/download/windows-v4.1.4/SHA256-Windows-4.1.4.txt).
 
 ## Aviso Legal e Direitos Autorais
 
